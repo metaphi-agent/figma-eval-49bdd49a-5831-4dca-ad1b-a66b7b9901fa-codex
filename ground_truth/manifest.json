@@ -1,0 +1,132 @@
+{
+  "figma_file_key": "mLzr95Yi2kwGyZBc44QiV7",
+  "total_frames": 21,
+  "frames": [
+    {
+      "name": "Dashboard",
+      "node_id": "4:2",
+      "gt_image": "Dashboard.png",
+      "target_route": "/"
+    },
+    {
+      "name": "Invoice List",
+      "node_id": "4:660",
+      "gt_image": "Invoice-List.png",
+      "target_route": "/invoice"
+    },
+    {
+      "name": "Invoice List Dropdown",
+      "node_id": "4:1140",
+      "gt_image": "Invoice-List-Dropdown.png",
+      "target_route": "/invoice?dropdown=1"
+    },
+    {
+      "name": "Schedule List",
+      "node_id": "4:1635",
+      "gt_image": "Schedule-List.png",
+      "target_route": "/schedule"
+    },
+    {
+      "name": "Board List",
+      "node_id": "4:2246",
+      "gt_image": "Board-List.png",
+      "target_route": "/tasks/board"
+    },
+    {
+      "name": "Customer List",
+      "node_id": "4:2803",
+      "gt_image": "Customer-List.png",
+      "target_route": "/customers"
+    },
+    {
+      "name": "Add Customer",
+      "node_id": "4:3258",
+      "gt_image": "Add-Customer.png",
+      "target_route": "/customers/new"
+    },
+    {
+      "name": "Task preview timeline",
+      "node_id": "4:3637",
+      "gt_image": "Task-preview-timeline.png",
+      "target_route": "/tasks/timeline"
+    },
+    {
+      "name": "Calendar day",
+      "node_id": "4:3942",
+      "gt_image": "Calendar-day.png",
+      "target_route": "/calendar/day"
+    },
+    {
+      "name": "Create Invoice",
+      "node_id": "4:4239",
+      "gt_image": "Create-Invoice.png",
+      "target_route": "/invoice/new"
+    },
+    {
+      "name": "Product",
+      "node_id": "4:4567",
+      "gt_image": "Product.png",
+      "target_route": "/analytics/products"
+    },
+    {
+      "name": "Add Product",
+      "node_id": "4:4981",
+      "gt_image": "Add-Product.png",
+      "target_route": "/analytics/products/new"
+    },
+    {
+      "name": "Calendar Month",
+      "node_id": "4:5455",
+      "gt_image": "Calendar-Month.png",
+      "target_route": "/calendar"
+    },
+    {
+      "name": "Create event",
+      "node_id": "4:5816",
+      "gt_image": "Create-event.png",
+      "target_route": "/calendar?create=1"
+    },
+    {
+      "name": "Task view",
+      "node_id": "4:6241",
+      "gt_image": "Task-view.png",
+      "target_route": "/tasks/list"
+    },
+    {
+      "name": "Calendar year",
+      "node_id": "4:6577",
+      "gt_image": "Calendar-year.png",
+      "target_route": "/calendar/year"
+    },
+    {
+      "name": "Chat",
+      "node_id": "4:7438",
+      "gt_image": "Chat.png",
+      "target_route": "/messages"
+    },
+    {
+      "name": "Sign Up",
+      "node_id": "4:7725",
+      "gt_image": "Sign-Up.png",
+      "target_route": "/signup"
+    },
+    {
+      "name": "Login",
+      "node_id": "4:8584",
+      "gt_image": "Login.png",
+      "target_route": "/login"
+    },
+    {
+      "name": "Recover",
+      "node_id": "4:9302",
+      "gt_image": "Recover.png",
+      "target_route": "/recover"
+    },
+    {
+      "name": "Confirm",
+      "node_id": "4:9333",
+      "gt_image": "Confirm.png",
+      "target_route": "/confirm"
+    }
+  ]
+}

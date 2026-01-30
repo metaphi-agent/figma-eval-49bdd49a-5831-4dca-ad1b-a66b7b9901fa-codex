@@ -1,0 +1,27 @@
+{
+  "fonts": {
+    "sans": "Nunito"
+  },
+  "colors": {
+    "bg": "#FAFAFB",
+    "surface": "#FFFFFF",
+    "text": "#030229",
+    "muted": "rgba(3,2,41,0.45)",
+    "primary": "#5B5BF0",
+    "primary-2": "#4B6FFF",
+    "blue": "#4A90FF",
+    "teal": "#3CC8C8",
+    "orange": "#FF8A65",
+    "yellow": "#F7C948",
+    "green": "#32C26A",
+    "red": "#FF4D4F",
+    "border": "rgba(3,2,41,0.06)"
+  },
+  "radius": {
+    "card": 10,
+    "pill": 999
+  },
+  "shadow": {
+    "card": "0 8px 30px rgba(3,2,41,0.06)"
+  }
+}
